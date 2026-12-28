@@ -83,6 +83,11 @@ there is `Brian E` if you want to ask me anything.
 - GamingKing2436's [nbt-bqn](https://github.com/GamingKing2436/nbt-bqn), a library for parsing Minecraft's NBT files.
 - 0racle's [bqn-viewmat](https://github.com/0racle/bqn-viewmat), a clone of J's Viewmat addon for displaying matrices.
 - 0racle's [bqn-pixbuf](https://github.com/0racle/bqn-pixbuf), for reading and writing images in several formats.
+- Daniikk1012's [bqn-repl-libs](https://github.com/Daniikk1012/bqn-repl-libs),
+  a collection of mini-libraries for interactive use:
+  - [A forgiving CSV parser](https://github.com/Daniikk1012/bqn-repl-libs/blob/master/csv.bqn)
+  - [Displaying images using Kitty image protocol](https://github.com/Daniikk1012/bqn-repl-libs/blob/master/kip.bqn)
+  - [A minimum-boilerplate Gnuplot wrapper](https://github.com/Daniikk1012/bqn-repl-libs/blob/master/plot.bqn)
 
 ## Neat Projects
 - Detegr's [bqed](https://github.com/Detegr/bqed), a text editor written with a modified
